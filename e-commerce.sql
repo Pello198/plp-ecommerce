@@ -189,26 +189,5 @@ CREATE INDEX IF NOT EXISTS idx_products_category ON products (category_id);
 CREATE INDEX IF NOT EXISTS idx_orders_customer ON orders (customer_id);
 CREATE INDEX IF NOT EXISTS idx_inventory_qty ON inventory (quantity);
 
-/*****************************************
- 4) (Optional) Example seed data - commented out
-   Uncomment to add example rows
-*****************************************/
 
--- INSERT INTO customers (first_name, last_name, email, phone, password_hash)
--- VALUES ('John', 'Doe', 'john.doe@example.com', '+254700000000', 'hash_here');
 
--- INSERT INTO categories (name) VALUES ('Electronics'), ('Accessories'), ('Home');
-
--- INSERT INTO suppliers (name, contact_email) VALUES ('Acme Supplies', 'sales@acme.com');
-
--- INSERT INTO products (sku, name, description, category_id, price) VALUES
--- ('LAP-001','Slim Laptop', 'A thin laptop', 1, 799.99),
--- ('MOU-100','Wireless Mouse', 'Ergonomic mouse', 2, 25.00);
-
--- INSERT INTO inventory (product_id, quantity) VALUES (1, 20), (2, 150);
-
--- INSERT INTO product_suppliers (product_id, supplier_id, supplier_sku) VALUES (1,1,'AC-LAP-001'), (2,1,'AC-MOU-100');
-
-/*****************************************
- 5) End of script
-*****************************************/
